@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# node
+node_modules/
+dist/
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+
+# env
+.env
+.env.*
+!.env.example
+
+# test/automation artifacts
+.playwright-mcp/
+*.log

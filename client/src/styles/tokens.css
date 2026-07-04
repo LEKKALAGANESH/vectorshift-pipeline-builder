@@ -1,0 +1,94 @@
+/**
+ * Design tokens — the single source of truth for the visual language.
+ * Every color, space, radius, shadow, and timing used in the app resolves to a
+ * token here. No component should introduce a raw hex value or magic pixel.
+ */
+
+:root {
+  /* ---- Color: surfaces & text (dark SaaS palette) ---- */
+  --color-bg: #0b0f1a;
+  --color-surface: #121a2b;
+  --color-surface-2: #1a2338;
+  --color-surface-3: #222d47;
+  --color-border: #2a3651;
+  --color-border-strong: #3a486a;
+
+  --color-text: #eef2fb;
+  --color-text-muted: #9aa7c2;
+  --color-text-subtle: #6b7897;
+
+  /* ---- Color: brand / primary ---- */
+  --color-primary: #6366f1;
+  --color-primary-hover: #7c7ff5;
+  --color-primary-active: #5457e0;
+  --color-primary-soft: rgba(99, 102, 241, 0.14);
+  --color-on-primary: #ffffff;
+
+  /* ---- Color: semantic ---- */
+  --color-success: #34d399;
+  --color-success-soft: rgba(52, 211, 153, 0.14);
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.14);
+  --color-warning: #fbbf24;
+
+  /* ---- Node category accents ---- */
+  --accent-input: #34d399;
+  --accent-output: #f472b6;
+  --accent-llm: #a78bfa;
+  --accent-text: #fbbf24;
+  --accent-filter: #22d3ee;
+  --accent-math: #60a5fa;
+  --accent-api: #fb923c;
+  --accent-note: #94a3b8;
+  --accent-conditional: #2dd4bf;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* ---- Radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* ---- Elevation ---- */
+  --shadow-sm: 0 1px 2px rgba(2, 6, 23, 0.4);
+  --shadow-md: 0 6px 16px rgba(2, 6, 23, 0.45);
+  --shadow-lg: 0 18px 40px rgba(2, 6, 23, 0.55);
+  --shadow-focus: 0 0 0 3px var(--color-primary-soft);
+
+  /* ---- Typography ---- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas,
+    monospace;
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 260ms;
+
+  /* ---- Z-index scale ---- */
+  --z-canvas: 1;
+  --z-toolbar: 10;
+  --z-overlay: 100;
+  --z-dialog: 110;
+}

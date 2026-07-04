@@ -1,0 +1,92 @@
+.canvas {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+
+.canvas :global(.react-flow) {
+  background: var(--color-bg);
+}
+
+/* Themed ReactFlow chrome to match the dark surface. */
+.canvas :global(.react-flow__controls) {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.canvas :global(.react-flow__controls-button) {
+  background: var(--color-surface-2);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+.canvas :global(.react-flow__controls-button:hover) {
+  background: var(--color-surface-3);
+}
+.canvas :global(.react-flow__controls-button svg) {
+  fill: currentColor;
+}
+
+.canvas :global(.react-flow__minimap) {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.canvas :global(.react-flow__handle) {
+  width: 9px;
+  height: 9px;
+  background: var(--color-surface-3);
+  border: 2px solid var(--node-accent, var(--color-primary));
+}
+.canvas :global(.react-flow__handle:hover) {
+  background: var(--node-accent, var(--color-primary));
+}
+
+.canvas :global(.react-flow__edge-path) {
+  stroke: var(--color-border-strong);
+  stroke-width: 2;
+}
+.canvas :global(.react-flow__edge.selected .react-flow__edge-path),
+.canvas :global(.react-flow__edge:hover .react-flow__edge-path) {
+  stroke: var(--color-primary);
+}
+
+/* ---- Empty state ---- */
+.empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  text-align: center;
+  padding: var(--space-6);
+  pointer-events: none;
+}
+
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: var(--space-2);
+  border-radius: var(--radius-lg);
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.emptyTitle {
+  margin: 0;
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.emptyHint {
+  margin: 0;
+  max-width: 320px;
+  font-size: var(--text-md);
+  color: var(--color-text-muted);
+}

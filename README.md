@@ -3,10 +3,9 @@
 A visual pipeline editor — drag nodes onto a canvas, wire them together, and validate the
 graph against a Python backend. Built for the VectorShift frontend technical assessment.
 
-> **Production rebuild.** The assessment shipped a `frontend/` (Create React App) and
-> `backend/` (FastAPI stub). This repo reimplements the full assignment to a
-> production bar in **`client/`** (Vite + React) and **`server/`** (layered FastAPI).
-> The original `frontend/` folder is left untouched for reference.
+> **Production rebuild.** The assessment shipped a Create React App frontend and a
+> FastAPI stub backend. This repo reimplements the full assignment to a production bar
+> in **`client/`** (Vite + React) and **`server/`** (layered FastAPI).
 
 ![Canvas](docs/01-canvas.png)
 
